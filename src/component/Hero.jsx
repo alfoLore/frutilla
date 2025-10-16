@@ -19,25 +19,23 @@ const Hero = () => {
                 data-aos-delay="300"
                 className="text-3xl pl-6 md:pl-14 "
               >
-                01________
+                Viajar fácil, viajar feliz....
               </h1>
               <h1
                 data-aos="fade-up"
                 className="text-5xl font-bold uppercase text-shadow"
               >
-                A helthy fruit
+                El viaje perfecto comienza aquí
               </h1>
               <p data-aos="fade-up" data-aos-delay="300" className="text-sm">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Aspernatur soluta modi optio suscipit ex ipsum minus hic,
-                voluptates accusantium dolor!
+                Organizamos tu experiencia completa: vuelos, alojamiento, aventuras, restaurantes y momentos únicos pensados para vos.
               </p>
               <button
                 data-aos="fade-up"
                 data-aos-delay="500"
                 className="border border-white px-4 py-2 rounded-lg"
               >
-                Shop Now
+                RESERVA
               </button>
             </div>
             {/* image section */}
@@ -57,7 +55,7 @@ const Hero = () => {
           data-aos="zoom-out"
           className="text-center text-[80px] sm:text-[120px] md:text-[150px] xl:text-[180px]  text-white uppercase font-bold absolute bottom-0 w-full z-0 text-shadow"
         >
-          berries
+          NOVA
         </h1>
         {sidebar && (
           <div className="absolute top-0 right-0 w-[120px] h-full bg-gradient-to-b from-primary to-secondary z-10">

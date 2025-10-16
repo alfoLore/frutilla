@@ -7,17 +7,17 @@ const Navbar = ({ sidebar, setSidebar }) => {
       <div data-aos="fade-down" className="container">
         <div className="flex justify-between items-center">
           <h1 className="text-4xl font-bold uppercase ">
-            Straw<span className="font-normal ">Berries</span>
+            NOVA <span className="font-normal ">Viatur</span>
           </h1>
           <ul className="space-x-14 text-xl hidden lg:flex">
             <li>
-              <a href="#">Home</a>
+              <a href="#"></a>
             </li>
             <li>
-              <a href="#">Where to find</a>
+              <a href="#"></a>
             </li>
             <li>
-              <a href="#">Contact</a>
+              <a href="#">Contactanos</a>
             </li>
           </ul>
           <div onClick={() => setSidebar(!sidebar)}>
